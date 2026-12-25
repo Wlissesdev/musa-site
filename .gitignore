@@ -2,3 +2,15 @@
 .env*
 Microsoft/
 *.log
+
+# Segredos e dados brutos de pesquisa — não versionar
+.env*
+!.env.example
+data/private/
+research/raw/
+interviews/raw/
+questionnaires/raw/
+exports/
+*.respondents.csv
+*.survey-responses.csv
+*.interview-transcript.txt
